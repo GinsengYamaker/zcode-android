@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_page">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_title"
+            android:textColor="@color/fg_primary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/settings_section_session" />
+
+        <LinearLayout style="@style/SettingsCard">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/settings_keepalive_title"
+                        android:textColor="@color/fg_primary"
+                        android:textSize="15sp" />
+                    <TextView
+                        style="@style/SettingsDesc"
+                        android:text="@string/settings_keepalive_desc" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switch_keepalive"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/settings_section_privacy" />
+
+        <LinearLayout style="@style/SettingsCard">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_privacy_text"
+                android:textColor="@color/fg_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/settings_section_display" />
+
+        <LinearLayout style="@style/SettingsCard">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_zoom_title"
+                android:textColor="@color/fg_primary"
+                android:textSize="15sp" />
+            <TextView
+                style="@style/SettingsDesc"
+                android:text="@string/settings_zoom_desc" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+                <SeekBar
+                    android:id="@+id/seek_zoom"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="40"
+                    android:progress="10" />
+                <TextView
+                    android:id="@+id/text_zoom_value"
+                    android:layout_width="52dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:textColor="@color/fg_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/settings_section_data" />
+
+        <LinearLayout style="@style/SettingsCard">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_clear_cache_title"
+                android:textColor="@color/fg_primary"
+                android:textSize="15sp" />
+            <TextView
+                style="@style/SettingsDesc"
+                android:text="@string/settings_clear_cache_desc" />
+            <Button
+                android:id="@+id/btn_clear_cache"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_btn_ghost"
+                android:stateListAnimator="@null"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="@string/settings_clear_cache_title"
+                android:textColor="@color/fg_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/SettingsSection"
+            android:text="@string/settings_section_about" />
+
+        <LinearLayout style="@style/SettingsCard">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_about_text"
+                android:textColor="@color/fg_secondary"
+                android:textSize="13sp" />
+            <TextView
+                android:id="@+id/text_version"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="monospace"
+                android:textColor="@color/fg_tertiary"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
