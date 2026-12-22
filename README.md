@@ -1,5 +1,7 @@
 # ZCode Mobile
 
+*[English version](README.en.md)*
+
 Неофициальный Android-клиент для официальной страницы удалённого управления ZCode.
 Проект создан на основе `https://github.com/woshihoujinxin/zcode-mobile-android` и доработан
 для локального использования: русский интерфейс, мобильный viewport и более ограниченная

@@ -1,5 +1,7 @@
 # Уведомление о происхождении
 
+*[English version](NOTICE.en.md)*
+
 Проект создан на основе `https://github.com/woshihoujinxin/zcode-mobile-android`.
 
 В локальной истории upstream указаны авторы коммитов `芝麻谷` и `ZCode`. Пользователь
